@@ -1,0 +1,6 @@
+{
+	"dependencies": {
+		"next": "15.6.0-canary.21",
+		"use-debounce": "^10.0.6"
+	}
+}
